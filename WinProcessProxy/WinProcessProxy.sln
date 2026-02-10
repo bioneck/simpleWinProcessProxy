@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WinProcessProxy", "WinProcessProxy.csproj", "{3B969B3E-6DA0-1B77-59E0-38F8BD67211B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B969B3E-6DA0-1B77-59E0-38F8BD67211B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B969B3E-6DA0-1B77-59E0-38F8BD67211B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B969B3E-6DA0-1B77-59E0-38F8BD67211B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B969B3E-6DA0-1B77-59E0-38F8BD67211B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0FA7017E-035D-4744-9A4D-3C1C8FF3FE60}
+	EndGlobalSection
+EndGlobal

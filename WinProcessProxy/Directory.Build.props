@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Point to VS Build Tools AppxPackage directory for PRI/Appx build tasks -->
+    <AppxMSBuildToolsPath>C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VisualStudio\v17.0\AppxPackage\</AppxMSBuildToolsPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="WinProcessProxy.Views.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer Padding="16">
+        <StackPanel Spacing="24" MaxWidth="600">
+            <!-- SOCKS5 Configuration -->
+            <StackPanel Spacing="12">
+                <TextBlock Text="SOCKS5 代理配置" Style="{StaticResource SubtitleTextBlockStyle}"/>
+
+                <StackPanel Spacing="4">
+                    <TextBlock Text="服务器地址"/>
+                    <TextBox x:Name="Socks5HostBox" PlaceholderText="例如: 127.0.0.1"/>
+                </StackPanel>
+
+                <StackPanel Spacing="4">
+                    <TextBlock Text="端口"/>
+                    <NumberBox x:Name="Socks5PortBox" Minimum="1" Maximum="65535"
+                               PlaceholderText="例如: 1080" SpinButtonPlacementMode="Compact"/>
+                </StackPanel>
+
+                <StackPanel Spacing="4">
+                    <TextBlock Text="用户名 (可选)"/>
+                    <TextBox x:Name="Socks5UsernameBox" PlaceholderText="留空表示无认证"/>
+                </StackPanel>
+
+                <StackPanel Spacing="4">
+                    <TextBlock Text="密码 (可选)"/>
+                    <PasswordBox x:Name="Socks5PasswordBox" PlaceholderText="留空表示无认证"/>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- Advanced Settings -->
+            <StackPanel Spacing="12">
+                <TextBlock Text="高级设置" Style="{StaticResource SubtitleTextBlockStyle}"/>
+
+                <StackPanel Spacing="4">
+                    <TextBlock Text="内部监听端口"/>
+                    <NumberBox x:Name="ListenerPortBox" Minimum="1024" Maximum="65535"
+                               Value="10800" SpinButtonPlacementMode="Compact"/>
+                </StackPanel>
+
+                <ToggleSwitch x:Name="KillOnCloseToggle" Header="关闭时终止所有子进程" IsOn="True"/>
+            </StackPanel>
+
+            <!-- Action Buttons -->
+            <StackPanel Orientation="Horizontal" Spacing="12">
+                <Button Content="保存设置" Click="SaveButton_Click" Style="{StaticResource AccentButtonStyle}"/>
+                <Button Content="测试连接" Click="TestButton_Click"/>
+            </StackPanel>
+
+            <InfoBar x:Name="StatusInfoBar" IsOpen="False" Severity="Informational"/>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

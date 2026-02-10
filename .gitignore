@@ -1,0 +1,47 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docuser
+
+# VS directories
+.vs/
+packages/
+
+# NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Windows AppX/MSIX
+AppPackages/
+BundleArtifacts/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.msixupload
+
+# Publish output
+publish/
+
+# Misc
+*.log
+nul
+Thumbs.db
+desktop.ini
+
+# WinDivert driver files (downloaded at runtime)
+*.sys
+
+# Claude Code local config
+.claude/
